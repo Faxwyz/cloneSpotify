@@ -1,0 +1,31 @@
+@import "tailwindcss";
+
+/* O caminho que configuramos no passo anterior para ele achar seu HTML */
+@source "./src/**/*.{html,js}";
+
+@theme {
+  /* Espaçamentos (spacing) */
+  --spacing-14: 3.5rem;
+  --spacing-125px: 125px;
+
+  /* Cores (colors) */
+  --color-hoverspt: #18D760;
+  --color-purple-main: #2D46B9;
+  --color-green-main: #1ED760;
+
+  /* Imagens de Fundo (backgroundImage) */
+  --background-image-spotify-theme: url('/img/bursts.svg');
+  --background-image-spotify-theme-mobile: url('/img/bursts-mobile.svg');
+
+  /* Tamanhos de Fundo (backgroundSize) */
+  /* Nota: O CSS não aceita o símbolo "%" no nome da variável, então tiramos ele do nome */
+  --background-size-175: 175%;
+  --background-size-195: 195%;
+
+  /* Posição de Fundo (backgroundPosition) */
+  --background-position-banner: 46% 4%;
+  --background-position-banner-mobile: top 25% center;
+
+  /* Tamanho de Fonte (fontSize) */
+  --font-size-9xl: 9rem;
+}
